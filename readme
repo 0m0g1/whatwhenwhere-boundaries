@@ -1,0 +1,25 @@
+# WhatWhenWhere.Earth — Boundaries (Public Assets)
+
+This repository hosts **public administrative boundary files** (country and subdivision polygons) used by the **WhatWhenWhere.Earth** app.
+
+The main application repository is private. This repo exists so the app can **fetch boundary data without authentication** and without bloating the main code repo.
+
+## What’s in here
+
+Boundaries are organized by administrative level:
+
+- **ADM0** — country borders (national boundaries)
+- **ADM1** — first-level subdivisions (states / provinces / regions)
+- **ADM2** — second-level subdivisions (counties / districts / municipalities)
+
+Most interactive “click a country → show provinces/states” use-cases only need **ADM1**.
+
+## Hosting approach
+
+⚠️ Large files are **NOT committed** to git history.
+
+Instead, boundary files are uploaded as **GitHub Release assets**. This keeps the repository small while still allowing the app to download files publicly.
+
+## Folder + file naming
+
+We use **ISO3 (ISO_A3) country codes** as stable IDs:
